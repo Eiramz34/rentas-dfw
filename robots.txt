@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rentasdfw.com/sitemap.xml
