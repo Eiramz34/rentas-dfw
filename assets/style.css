@@ -141,3 +141,6 @@ label.check input{width:auto;margin:0}
 .page ul,.page ol{padding-left:20px}
 .page li{margin:5px 0}
 .cta .muted{font-size:14.5px}
+.kit{display:flex;flex-direction:column;gap:10px;background:#f1f8f7;border:1px solid #cfe5e2;border-radius:12px;padding:14px;margin:22px 0 4px}
+.kit p{margin:4px 0 0;color:var(--muted);font-size:14.5px}
+.kit .btn{align-self:flex-start}
